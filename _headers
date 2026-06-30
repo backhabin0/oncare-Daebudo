@@ -4,6 +4,9 @@
   Referrer-Policy: strict-origin-when-cross-origin
   Permissions-Policy: camera=(), microphone=(), geolocation=()
 
+/title.png
+  Cache-Control: public, max-age=31536000, immutable
+
 /Images/*
   Cache-Control: public, max-age=31536000, immutable
 
