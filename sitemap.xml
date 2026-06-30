@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  TODO: 아래 <loc> 태그 안의 YOUR-SITE.pages.dev를
+        실제 Cloudflare Pages 배포 주소로 모두 교체하세요.
+        예시: https://daebudo-hasugu.pages.dev/
+-->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://YOUR-SITE.pages.dev/</loc>
+    <lastmod>2026-06-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+  </url>
+</urlset>
