@@ -1,5 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /code.html
 
-# TODO: 아래 Sitemap 주소의 YOUR-SITE.pages.dev를 실제 Cloudflare Pages 배포 주소로 교체하세요
-Sitemap: https://YOUR-SITE.pages.dev/sitemap.xml
+Sitemap: https://oncare-daebudo.pages.dev/sitemap.xml
